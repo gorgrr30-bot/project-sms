@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System (SMS) | Home</title>
+  <!-- ربط ملف التنسيقات الخارجي -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= الشريط العلوي (Navbar) ================= -->
+  <nav class="navbar">
+    <div class="container">
+      <!-- شعار واسم النظام -->
+      <a href="index.html" class="brand">
+        <div class="brand-icon">SMS</div>
+        <span>Student Management System</span>
+      </a>
+
+      <!-- روابط التنقل -->
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#courses-preview">Courses</a></li>
+        <li><a href="login.html" class="btn btn-accent btn-sm">Portal Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= القسم الترحيبي (Hero Section) ================= -->
+  <header class="hero">
+    <div class="container">
+      <h1>Integrated Academic Student Management System</h1>
+      <p>
+        A centralized web platform designed to manage student records, academic departments,
+        course assignments, daily attendance tracking, and real-time examination grades.
+      </p>
+      <div class="hero-buttons">
+        <a href="login.html" class="btn btn-accent">Access Academic Portal</a>
+        <a href="#features" class="btn btn-outline" style="color: #fff; border-color: #64748b;">Explore System Modules</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= المحتوى الرئيسي ================= -->
+  <main class="container">
+
+    <!-- إحصائيات حية يتم حسابها تلقائياً من قاعدة البيانات في ملف app.js -->
+    <section class="stats-grid" id="live-stats">
+      <div class="stat-card">
+        <div class="stat-number" id="stat-students">0</div>
+        <div class="stat-label">Enrolled Students</div>
+      </div>
+      <div class="stat-card accent">
+        <div class="stat-number" id="stat-instructors">0</div>
+        <div class="stat-label">Academic Staff</div>
+      </div>
+      <div class="stat-card success">
+        <div class="stat-number" id="stat-courses">0</div>
+        <div class="stat-label">Active Courses</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="stat-departments">0</div>
+        <div class="stat-label">Academic Departments</div>
+      </div>
+    </section>
+
+    <!-- مميزات النظام وصلاحيات المستخدمين حسب الـ SRS -->
+    <h2 class="section-title" id="features">Role-Based System Capabilities (SRS)</h2>
+    <section class="features-grid">
+      <div class="card">
+        <h3>Administration Control</h3>
+        <p>
+          Full CRUD management for student profiles, faculty members, academic departments,
+          course credit hours, and student-course enrollments.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Instructor Workspace</h3>
+        <p>
+          Dedicated portal for professors and teaching assistants to record daily attendance
+          (Present, Absent, Excused) and submit Midterm, Practical, and Final grades.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Student Academic Portal</h3>
+        <p>
+          Real-time access to personal academic profiles, enrolled courses, attendance
+          percentages, and automatically calculated total course grades.
+        </p>
+      </div>
+    </section>
+
+    <!-- عرض الأقسام الأكاديمية من جدول Department -->
+    <h2 class="section-title" id="departments">Academic Departments</h2>
+    <section class="features-grid" id="home-departments-list">
+      <!-- يتم ملء هذا القسم تلقائياً من الجافاسكريبت -->
+    </section>
+
+    <!-- عرض المواد الدراسية المتاحة من جدول Course -->
+    <h2 class="section-title" id="courses-preview">Available Academic Courses</h2>
+    <div class="table-responsive" style="margin-bottom: 50px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Title</th>
+            <th>Credit Hours</th>
+            <th>Instructor</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody id="home-courses-tbody">
+          <!-- يتم ملء صفوف المواد تلقائياً من ملف app.js -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <!-- ================= الفوتر السفلي ================= -->
+  <footer>
+    <div class="container">
+      <p>
+        <span>Student Management System (SMS)</span> — Higher Institute for Computer Science & Information Systems
+      </p>
+      <p style="font-size: 0.8rem; margin-top: 5px;">
+        Developed by: George Salah, Rofael Nabil, Romany Ibrahim, Abdelrahman El-Sayed
+      </p>
+    </div>
+  </footer>
+
+  <!-- استدعاء ملف الجافاسكريبت الرئيسي -->
+  <script src="js/app.js"></script>
+</body>
+</html>
